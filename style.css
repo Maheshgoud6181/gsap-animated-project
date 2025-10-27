@@ -322,3 +322,156 @@ nav h1 i {
   border-right: 2px solid #dddcdc;
   padding-right: 3rem;
 }
+
+@media (max-width: 900px) {
+  nav {
+    flex-direction: column;
+    padding: 20px 20px;
+    gap: 20px;
+  }
+
+  .part2 h4, .part2 button {
+    font-size: 16px;
+    padding: 10px 20px;
+    gap: 16px;
+  }
+
+  .center {
+    flex-direction: column;
+    padding: 20px 20px;
+    height: auto;
+  }
+
+  .center-part1, .center-part2 {
+    width: 100%;
+    height: auto;
+    position: static;
+    display: block;
+  }
+
+  .center-part2 img {
+    min-height: 250px;
+    width: 100%;
+    position: static;
+  }
+
+  .section1bottom {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 20px;
+  }
+
+  .section1bottom img {
+    height: 30px;
+  }
+
+  .container {
+    flex-direction: column;
+    padding: 10px;
+    gap: 30px;
+  }
+
+  .elem {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    margin-bottom: 20px;
+    flex-direction: column;
+  }
+
+  .services h3 {
+    font-size: 1.5rem;
+  }
+  .services p {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .section3 .center {
+    flex-direction: column;
+    padding: 20px;
+    width: 98%;
+    margin-top: 2rem;
+  }
+
+  .section3 .center-part2 img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .internationalServices {
+    flex-direction: column;
+    padding: 20px;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .leftPart,
+  .centerPart {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 2px solid #dddcdc;
+    padding-bottom: 1rem;
+  }
+
+  .services,
+  .section4 .services {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 20px;
+  }
+
+  html, body, section {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
+
+/* For very small screens (max-width: 600px) */
+@media (max-width: 600px) {
+  nav h1 {
+    font-size: 28px;
+  }
+  .center-part1 h1,
+  .section3 .center-part1 h1 {
+    font-size: 2rem;
+  }
+  .elem-part1 h2 {
+    font-size: 1.3rem;
+  }
+  .elem-part1 h4,
+  .section3 .center-part1 button,
+  nav button {
+    font-size: 1rem;
+    padding: 10px 12px;
+  }
+}
+
+
+/* Hide the mobile error on large screens, show the website */
+.mobile-error {
+  display: none;
+  text-align: center;
+  color: #fff;
+  background: #111;
+  padding: 40px 15px;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 9999;
+  font-size: 1.6rem;
+}
+
+/* On small screens, show the error and hide everything else */
+@media (max-width: 900px) {
+  body > *:not(.mobile-error) {
+    display: none !important;
+  }
+  .mobile-error {
+    display: block;
+  }
+  html, body {
+    background: #111;
+  }
+}
